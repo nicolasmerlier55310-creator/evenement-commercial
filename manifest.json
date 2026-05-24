@@ -1,0 +1,25 @@
+{
+  "name": "Escape Game Évènement Commercial - Nicolas MERLIER",
+  "short_name": "Escape Event",
+  "description": "Escape game pédagogique sur l'organisation d'un évènement commercial.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f8fb",
+  "theme_color": "#004475",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
